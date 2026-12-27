@@ -35,7 +35,7 @@ module EventSourceryTodoApp
     end
 
     def json_params
-      # Coerce this into a symbolised Hash so Sintra data structures
+      # Coerce this into a symbolised Hash so Sinatra data structures
       # don't leak into the command layer.
       Hash[
         params.merge(
